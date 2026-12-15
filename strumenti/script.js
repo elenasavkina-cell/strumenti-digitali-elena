@@ -89,11 +89,13 @@ const filters=document.querySelector('#filters');
 const count=document.querySelector('#result-count');
 const empty=document.querySelector('#empty');
 const searchGuide=document.querySelector('#search-guide');
+const advertisingGuide=document.querySelector('#advertising-guide');
 function render(){
  const found=tools.filter(tool=>active==='Tutte le categorie'||tool.uses.includes(active));
  count.textContent=`${found.length} strumenti`;
  empty.style.display=found.length?'none':'block';
  if(searchGuide)searchGuide.hidden=active!=='Farsi trovare su Google';
+ if(advertisingGuide)advertisingGuide.hidden=active!=='Pubblicità e misurazione';
  grid.innerHTML=found.map(tool=>`<article class="tool-card"><div class="card-top"><span class="tool-logo" style="background:${tool.x}">${tool.n[0]}</span><span class="badge">${tool.p}</span></div><p class="tool-category">${tool.uses.join(' · ')}</p><h3>${tool.n}</h3><p>${tool.d}</p><div class="ideal">✓ <span><b>Utile per</b>${tool.b}</span></div><label>SI COMBINA BENE CON</label><div class="tags">${tool.w.map(item=>`<span>${item}</span>`).join('')}</div><a href="${tool.u}" target="_blank" rel="noopener">Visita il sito ufficiale ↗</a></article>`).join('');
 }
 function drawFilters(){
@@ -153,3 +155,4 @@ if(advisor){
  function restart(){step=0;Object.keys(answers).forEach(key=>delete answers[key]);questionBox.hidden=false;progress.hidden=false;resultBox.hidden=true;showQuestion();questionBox.querySelector('button').focus()}
  showQuestion();
 }
+
