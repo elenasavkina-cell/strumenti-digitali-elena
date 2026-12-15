@@ -161,11 +161,11 @@ const knowledge = [
   },
   {
     id: 'pubblicita-online',
-    terms: ['fare pubblicita', 'pubblicita online', 'google ads', 'meta ads', 'facebook ads', 'instagram ads', 'whatsapp ads', 'click to whatsapp', 'sponsorizzare', 'gestione inserzioni', 'budget pubblicitario', 'campagna pubblicitaria', 'pubblicita per azienda'],
-    title: 'Scegli tra ricerca, scoperta e conversazione',
-    answer: 'Google Search intercetta soprattutto chi sta già cercando una soluzione; Facebook e Instagram aiutano a far scoprire una proposta; gli annunci che aprono WhatsApp portano il contatto in una conversazione. Prima della piattaforma definisci risultato, destinazione, capacità di risposta e misurazione.',
+    terms: ['fare pubblicita', 'pubblicita online', 'google ads', 'meta ads', 'facebook ads', 'instagram ads', 'whatsapp ads', 'click to whatsapp', 'sponsorizzare', 'gestione inserzioni', 'budget pubblicitario', 'campagna pubblicitaria', 'pubblicita per azienda', 'come cambia meta', 'pubblicita whatsapp stato', 'advantage plus'],
+    title: 'Scegli il canale, poi controlla l’intero percorso',
+    answer: 'Google Search intercetta soprattutto chi sta già cercando una soluzione; Facebook e Instagram aiutano a far scoprire una proposta; gli annunci che aprono WhatsApp portano il contatto in una conversazione. Meta integra sempre di più campagne, messaggi e automazione, ma assistenza, marketing diretto e consenso restano finalità diverse.',
     tools: [['Google Search', 'Per una domanda già espressa con ricerche precise.'], ['Facebook e Instagram', 'Per far scoprire l’offerta attraverso contenuti e pubblici.'], ['Annunci che aprono WhatsApp', 'Per richieste che richiedono domande, preventivi o consulenza.']],
-    links: [['Google Ads, Meta Ads o WhatsApp: da dove iniziare?', '/blog/google-meta-whatsapp-pubblicita-online/'], ['Corsi ufficiali sulla pubblicità digitale', '/impara/#pubblicita'], ['Strumenti per pubblicità e misurazione', '/strumenti/?cat=Pubblicit%C3%A0%20e%20misurazione#strumenti']]
+    links: [['Google Ads, Meta Ads o WhatsApp: da dove iniziare?', '/blog/google-meta-whatsapp-pubblicita-online/'], ['Come cambia la pubblicità su Facebook, Instagram e WhatsApp', '/blog/pubblicita-facebook-instagram-whatsapp-come-cambia/'], ['Corsi ufficiali sulla pubblicità digitale', '/impara/#pubblicita'], ['Strumenti per pubblicità e misurazione', '/strumenti/?cat=Pubblicit%C3%A0%20e%20misurazione#strumenti']]
   },
   {
     id: 'pubblicita',
@@ -346,3 +346,4 @@ document.querySelectorAll('.examples button').forEach(button => button.addEventL
   input.value = button.textContent;
   runSearch(input.value, false);
 }));
+
