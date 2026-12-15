@@ -14,6 +14,7 @@
     '/assets/file-caricati-ai-privacy.svg':'/assets/file-caricati-ai-privacy-dark.svg',
     '/assets/recensioni-online.svg':'/assets/recensioni-online-dark.svg',
     '/assets/pubblicita-digitale-canali.svg':'/assets/pubblicita-digitale-canali-dark.svg',
+    '/assets/pubblicita-meta-whatsapp-2026.svg':'/assets/pubblicita-meta-whatsapp-2026-dark.svg',
     '/assets/telefono-pubblicita-personalizzata.svg':'/assets/telefono-pubblicita-personalizzata-dark.svg',
     '/assets/tour-virtuali-realta-aumentata.svg':'/assets/tour-virtuali-realta-aumentata-dark.svg',
     '/assets/traduttori-in-viaggio.svg':'/assets/traduttori-in-viaggio-dark.svg',
@@ -74,3 +75,4 @@
   if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',install);
   else install();
 })();
+
