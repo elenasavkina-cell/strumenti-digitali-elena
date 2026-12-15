@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Facebook, Instagram e WhatsApp in un percorso pubblicitario integrato</title>
+  <desc id="desc">Due superfici social, una conversazione e un sistema automatico sono collegati da un unico percorso, con un punto finale da verificare.</desc>
+  <path d="M118 492H1082" stroke="#526174" stroke-width="2"/>
+  <rect x="118" y="126" width="254" height="286" rx="8" fill="#fff"/>
+  <circle cx="158" cy="167" r="16" fill="#2457ff"/>
+  <rect x="190" y="154" width="132" height="12" rx="6" fill="#cfd6df"/>
+  <rect x="150" y="207" width="190" height="106" rx="5" fill="#dce7ff"/>
+  <path d="M176 286l47-45 38 31 30-28 25 42" fill="none" stroke="#2457ff" stroke-width="8"/>
+  <rect x="150" y="340" width="160" height="10" rx="5" fill="#cfd6df"/>
+  <rect x="150" y="367" width="114" height="10" rx="5" fill="#cfd6df"/>
+  <rect x="474" y="92" width="214" height="340" rx="28" fill="#fff"/>
+  <rect x="499" y="130" width="164" height="232" rx="6" fill="#d8f3f0"/>
+  <circle cx="550" cy="218" r="38" fill="#24a7a0" opacity=".55"/>
+  <path d="M517 320l46-48 38 32 35-45 26 61" fill="none" stroke="#2457ff" stroke-width="9"/>
+  <circle cx="581" cy="394" r="13" fill="#b8e320"/>
+  <path d="M374 260H448" stroke="#b8e320" stroke-width="10"/>
+  <path d="m430 242 21 18-21 18" fill="none" stroke="#b8e320" stroke-width="10"/>
+  <path d="M691 260H770" stroke="#b8e320" stroke-width="10"/>
+  <path d="m752 242 21 18-21 18" fill="none" stroke="#b8e320" stroke-width="10"/>
+  <path d="M804 151h222a36 36 0 0 1 36 36v146a36 36 0 0 1-36 36H922l-52 50 10-50h-76a36 36 0 0 1-36-36V187a36 36 0 0 1 36-36Z" fill="#fff"/>
+  <rect x="820" y="205" width="188" height="13" rx="6" fill="#cfd6df"/>
+  <rect x="820" y="246" width="143" height="13" rx="6" fill="#cfd6df"/>
+  <rect x="820" y="287" width="169" height="13" rx="6" fill="#cfd6df"/>
+  <circle cx="1033" cy="339" r="18" fill="#b8e320"/>
+  <circle cx="581" cy="515" r="66" fill="none" stroke="#fff" stroke-width="7"/>
+  <circle cx="581" cy="515" r="14" fill="#2457ff"/>
+  <path d="M581 449V420M527 478l-25-16M635 478l25-16M527 552l-25 16M635 552l25 16" stroke="#b8e320" stroke-width="7" stroke-linecap="round"/>
+  <path d="M647 515H978" stroke="#b8e320" stroke-width="10"/>
+  <path d="m956 494 24 21-24 21" fill="none" stroke="#b8e320" stroke-width="10"/>
+  <circle cx="1030" cy="515" r="28" fill="#b8e320"/>
+  <path d="m1017 515 10 10 20-23" fill="none" stroke="#07182f" stroke-width="7"/>
+</svg>
