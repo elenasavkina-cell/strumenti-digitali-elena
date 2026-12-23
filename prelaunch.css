@@ -465,3 +465,49 @@
   .resource-grid h2, .about-grid h2, .tourism-featured-grid h2 { font-size: 1.5625rem; line-height: 1.17; }
   .article-page .prose h2 { margin-top: 30px; margin-bottom: 12px; font-size: 1.5rem; line-height: 1.24; }
 }
+
+/* Turismo: ripristina lo spazio interno del riquadro editoriale.
+   Impara: allinea i titoli specifici alla gerarchia comune. */
+@media screen {
+  .subhero + .collection-note { padding: 40px 0; }
+  .subhero + .collection-note .kicker { margin-bottom: 12px; color: var(--signal); }
+  .subhero + .collection-note h2 {
+    font-size: clamp(1.875rem, 2.8vw, 2.375rem);
+    line-height: 1.14; margin-bottom: 16px; max-width: 920px;
+    color: var(--panel-text);
+  }
+  .subhero + .collection-note p:not(.kicker) { max-width: 900px; margin-bottom: 14px; }
+  .subhero + .collection-note p:last-child { margin-bottom: 0; }
+  .subhero + .collection-note a { color: var(--panel-text); text-underline-offset: 3px; }
+
+  .learning-hero { padding-top: 48px; padding-bottom: 56px; row-gap: 28px; }
+  .level-test { padding-top: 48px; padding-bottom: 48px; }
+  .path { padding-top: 48px; padding-bottom: 56px; }
+  .level-head { margin-bottom: 30px; }
+  .level-head h2, .level-test-copy h2, .tutor-grid h2 {
+    font-size: clamp(1.875rem, 2.8vw, 2.375rem);
+    line-height: 1.14; margin-bottom: 16px;
+  }
+  .course h3 { font-size: 1.5rem; line-height: 1.18; margin-top: 26px; margin-bottom: 12px; }
+  .course { min-height: 350px; }
+  .course-grid-four .course { min-height: 320px; }
+  .level-test-result h3 { font-size: 1.625rem; line-height: 1.18; }
+  .tutor-section { padding: 56px 0; }
+  .method-note { padding: 42px 0 52px; }
+}
+@media screen and (max-width: 900px) {
+  .course, .course-grid-four .course { min-height: 0; }
+}
+@media screen and (max-width: 620px) {
+  .subhero + .collection-note { padding: 26px 0; }
+  .subhero + .collection-note h2,
+  .level-head h2, .level-test-copy h2, .tutor-grid h2 {
+    font-size: 1.5rem; line-height: 1.24; margin-bottom: 12px;
+  }
+  .learning-hero { padding-top: 28px; padding-bottom: 28px; row-gap: 24px; }
+  .level-test, .path, .tutor-section { padding-top: 32px; padding-bottom: 36px; }
+  .level-head { margin-bottom: 22px; }
+  .course h3 { font-size: 1.25rem; line-height: 1.22; margin-top: 18px; }
+  .level-test-result h3 { font-size: 1.375rem; }
+  .method-note { padding: 30px 0 36px; }
+}
