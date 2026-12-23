@@ -495,3 +495,50 @@
   .tourism-featured-side figure { grid-area: illustration; align-self: center; margin: 0; width: 100%; }
   .tourism-featured-side img { object-fit: contain; }
 }
+
+/* Gerarchia mobile unificata — lascia intatti desktop, stampa e struttura dei contenuti. */
+@media screen and (max-width: 760px) {
+  h1, h2, h3 { overflow-wrap: anywhere; text-wrap: balance; }
+  body h1,
+  body :is(.hero, .subhero, .split-subhero, .learning-hero, .question-page, .assistant-hero) h1 {
+    font-size: var(--mobile-title-hero); line-height: var(--mobile-leading-hero);
+    margin-bottom: var(--mobile-title-gap);
+  }
+  .article-page .article-head h1 {
+    font-size: var(--mobile-title-article); line-height: var(--mobile-leading-title);
+    margin-bottom: 0;
+  }
+  body h2,
+  body :is(.resource-grid, .about-grid, .level-head, .level-test-copy, .tutor-grid, .category-guide, .advisor-copy, .archive-result, .interactive-test) h2,
+  body .collection-note > .shell > h2 {
+    font-size: var(--mobile-title-section); line-height: var(--mobile-leading-section);
+    margin-bottom: var(--mobile-title-gap);
+  }
+  body .article-card h2, body .tourism-featured-grid h2 {
+    font-size: var(--mobile-title-article); line-height: var(--mobile-leading-title);
+    margin-bottom: var(--mobile-title-gap);
+  }
+  .article-page .prose h2 {
+    font-size: var(--mobile-title-section); line-height: var(--mobile-leading-section);
+    margin-top: 34px; margin-bottom: 12px;
+  }
+  body h3,
+  body :is(.course, .tool-card, .collection-actions, .level-test-result, .advisor-result, .test-result, .learning-card, .prose, .topic-grid) h3,
+  body .assistant-principles h2 {
+    font-size: var(--mobile-title-subsection); line-height: var(--mobile-leading-subsection);
+  }
+  body .course h3 { margin-top: 24px; margin-bottom: 12px; }
+  body .tool-card h3, body .collection-actions h3 { margin-bottom: 12px; }
+  body .topic-grid.four h3 { font-size: var(--mobile-title-card-compact); line-height: 1.22; margin: 14px 0 8px; }
+  /* Etichette e domande dei test restano elementi funzionali, non titoli editoriali. */
+  body .result-grid h3 { font-size: .8rem; line-height: 1.4; }
+  body .advisor-question h3 { font-size: 1.2rem; line-height: 1.45; }
+  .subhero + .collection-note { padding: 28px 0; }
+  .subhero + .collection-note .kicker { margin-bottom: 12px; }
+  .subhero + .collection-note h2 { margin-bottom: var(--mobile-title-gap); }
+  .subhero + .collection-note p:last-child { margin-bottom: 0; }
+  .tourism-featured-grid { gap: 20px; margin-top: 24px; }
+  body .tourism-featured-grid h2 { margin-bottom: 0; }
+  .article-card .kicker { margin-bottom: 12px; }
+  .level-head { margin-bottom: 28px; }
+}
