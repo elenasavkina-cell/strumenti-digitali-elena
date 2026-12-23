@@ -465,3 +465,56 @@
   .resource-grid h2, .about-grid h2, .tourism-featured-grid h2 { font-size: 1.5625rem; line-height: 1.17; }
   .article-page .prose h2 { margin-top: 30px; margin-bottom: 12px; font-size: 1.5rem; line-height: 1.24; }
 }
+
+/* Turismo: ripristina lo spazio interno del riquadro editoriale.
+   Impara: allinea i titoli specifici alla gerarchia comune. */
+@media screen and (min-width: 761px) {
+  .subhero + .collection-note { padding: 40px 0; }
+  .subhero + .collection-note .kicker { margin-bottom: 12px; color: var(--signal); }
+  .subhero + .collection-note h2 {
+    font-size: clamp(1.875rem, 2.8vw, 2.375rem);
+    line-height: 1.14; margin-bottom: 16px; max-width: 920px;
+    color: var(--panel-text);
+  }
+  .subhero + .collection-note p:not(.kicker) { max-width: 900px; margin-bottom: 14px; }
+  .subhero + .collection-note p:last-child { margin-bottom: 0; }
+  .subhero + .collection-note a { color: var(--panel-text); text-underline-offset: 3px; }
+
+  .learning-hero { padding-top: 48px; padding-bottom: 56px; row-gap: 28px; }
+  .level-test { padding-top: 48px; padding-bottom: 48px; }
+  .path { padding-top: 48px; padding-bottom: 56px; }
+  .level-head { margin-bottom: 30px; }
+  .level-head h2, .level-test-copy h2, .tutor-grid h2 {
+    font-size: clamp(1.875rem, 2.8vw, 2.375rem);
+    line-height: 1.14; margin-bottom: 16px;
+  }
+  .course h3 { font-size: 1.5rem; line-height: 1.18; margin-top: 26px; margin-bottom: 12px; }
+  .course { min-height: 350px; }
+  .course-grid-four .course { min-height: 320px; }
+  .level-test-result h3 { font-size: 1.625rem; line-height: 1.18; }
+  .tutor-section { padding: 56px 0; }
+  .method-note { padding: 42px 0 52px; }
+}
+
+@media screen and (min-width: 761px) and (max-width: 900px) {
+  .course, .course-grid-four .course { min-height: 0; }
+}
+
+/* Turismo: anteprima compatta solo su desktop; il markup e il mobile restano invariati. */
+@media screen and (min-width: 761px) {
+  .resource-preview.tourism-featured { padding-top: 40px; padding-bottom: 40px; }
+  .tourism-featured-grid {
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr);
+    grid-template-areas: "title illustration" "description illustration" "link illustration";
+    grid-template-rows: auto auto 1fr;
+    gap: 14px 48px; align-items: start; margin-top: 24px;
+  }
+  .tourism-featured-grid > div:first-child { grid-area: title; }
+  .tourism-featured-grid > div:first-child .kicker { margin-bottom: 14px; }
+  .tourism-featured-grid > div:first-child h2 { margin-bottom: 0; }
+  .tourism-featured-side { display: contents; }
+  .tourism-featured-side p { grid-area: description; max-width: 580px; margin: 0; }
+  .tourism-featured-side .text-link { grid-area: link; justify-self: start; align-self: start; margin-top: 0; }
+  .tourism-featured-side figure { grid-area: illustration; align-self: center; margin: 0; width: 100%; }
+  .tourism-featured-side img { object-fit: contain; }
+}
