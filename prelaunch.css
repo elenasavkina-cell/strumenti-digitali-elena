@@ -417,7 +417,7 @@
 }
 
 /* Gerarchia editoriale compatta — solo schermo, senza modifiche alla stampa. */
-@media screen {
+@media screen and (min-width: 761px) {
   h1 { font-size: clamp(2.5rem, 4vw, 3.5rem); line-height: 1.08; margin-bottom: 24px; }
   h2 { font-size: clamp(1.875rem, 2.8vw, 2.375rem); line-height: 1.14; }
   .hero { padding-top: 48px; padding-bottom: 56px; row-gap: 32px; }
@@ -441,29 +441,6 @@
   }
   .tourism-featured-grid { margin-top: 32px; }
   .prose h2 { font-size: 1.875rem; line-height: 1.2; margin-top: 42px; margin-bottom: 16px; }
-}
-@media screen and (max-width: 760px) {
-  .article-card, .article-card-latest { grid-template-columns: minmax(0, 1fr); gap: 20px; }
-}
-@media screen and (max-width: 620px) {
-  h1 { font-size: clamp(1.875rem, 8.5vw, 2.25rem); }
-  h2 { font-size: clamp(1.5rem, 6.4vw, 1.875rem); }
-  .hero { padding-top: 26px; padding-bottom: 24px; row-gap: 24px; }
-  .hero h1 { font-size: clamp(2rem, 9.2vw, 2.25rem); margin-bottom: 18px; }
-  .learning-hero h1, .subhero h1, .split-subhero h1, .question-page h1 {
-    font-size: clamp(1.875rem, 8.5vw, 2.25rem);
-  }
-  .article-page .article-head h1 { font-size: clamp(1.75rem, 8.2vw, 2rem); line-height: 1.13; }
-  .article-index { padding: 32px 0; }
-  .article-list { margin-top: 24px; }
-  .article-card { padding: 26px 0; gap: 16px; }
-  .article-card-latest { padding: 26px 14px; }
-  .article-card h2 { font-size: 1.5625rem; line-height: 1.17; margin-bottom: 12px; }
-  .topics, .about, .resource-preview { padding-top: 30px; padding-bottom: 30px; }
-  .topics > h2 { margin: 24px 0 26px; }
-  .resource-grid, .about-grid, .tourism-featured-grid { margin-top: 22px; }
-  .resource-grid h2, .about-grid h2, .tourism-featured-grid h2 { font-size: 1.5625rem; line-height: 1.17; }
-  .article-page .prose h2 { margin-top: 30px; margin-bottom: 12px; font-size: 1.5rem; line-height: 1.24; }
 }
 
 /* Turismo: ripristina lo spazio interno del riquadro editoriale.
